@@ -1,0 +1,12 @@
+.git
+.gitignore
+.dockerignore
+docker-compose.yml
+README.md
+docs/
+data/
+**/node_modules
+**/dist
+**/.vscode
+**/.idea
+*.log

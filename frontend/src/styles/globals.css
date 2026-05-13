@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  html, body, #root {
+    height: 100%;
+  }
+  body {
+    background:
+      radial-gradient(1100px 600px at -10% -20%, rgba(61, 99, 255, 0.18), transparent 60%),
+      radial-gradient(900px 500px at 110% 10%, rgba(120, 80, 255, 0.12), transparent 60%),
+      #05070d;
+  }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.08); border-radius: 6px; }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.16); }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl;
+  }
+  .input {
+    @apply w-full h-10 rounded-lg bg-white/[0.04] border border-white/10 px-3 text-sm
+           placeholder:text-slate-500 focus:outline-none focus:border-brand-400/60
+           focus:ring-4 focus:ring-brand-500/15 transition;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 h-10 px-4 rounded-lg
+           text-sm font-medium transition focus:outline-none focus-visible:ring-4
+           focus-visible:ring-brand-500/30 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-brand-500 hover:bg-brand-400 text-white shadow-soft;
+  }
+  .btn-ghost {
+    @apply btn bg-white/[0.04] hover:bg-white/[0.08] text-slate-200 border border-white/10;
+  }
+  .btn-danger {
+    @apply btn bg-rose-500/90 hover:bg-rose-500 text-white;
+  }
+  .card {
+    @apply glass rounded-2xl shadow-soft;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs
+           bg-white/[0.05] border border-white/10 text-slate-300;
+  }
+}
