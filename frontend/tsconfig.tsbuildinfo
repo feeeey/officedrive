@@ -1,1 +1,0 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/api/client.ts","./src/components/modal.tsx","./src/components/toast.tsx","./src/components/topbar.tsx","./src/lib/format.ts","./src/pages/admin.tsx","./src/pages/files.tsx","./src/pages/login.tsx"],"version":"5.9.3"}

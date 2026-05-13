@@ -8,6 +8,8 @@ data/
 # Node
 node_modules/
 frontend/dist/
+frontend/tsconfig.tsbuildinfo
+**/*.tsbuildinfo
 
 # Go
 backend/officedrive
